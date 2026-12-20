@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EcoAction - Take action against climate change and build a greener future.">
+    <title>EcoAction | Climate Action</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">🌿 EcoAction</a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#actions">Actions</a></li>
+            <li><a href="#calculator">Calculator</a></li>
+            <li><a href="#quiz">Quiz</a></li>
+            <li><a href="#volunteer">Volunteer</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HOME SECTION -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tagline">🌍 OUR PLANET, OUR RESPONSIBILITY</p>
+        <h1>Save Earth,<br>Secure Our Future.</h1>
+        <p>
+            Climate change is a global challenge.
+            Let's take small steps today for a greener tomorrow.
+        </p>
+        <a href="#actions" class="btn">Explore Climate Actions</a>
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="section" id="about">
+    <h2>About Climate Action</h2>
+    <p class="section-intro">
+        Climate Action means taking steps to protect our planet
+        from global warming and climate change.
+    </p>
+
+    <div class="about-grid">
+        <div class="about-card">
+            <h3>🌡️ Global Warming</h3>
+            <p>Rising temperatures affect our environment,
+            weather and natural resources.</p>
+        </div>
+
+        <div class="about-card">
+            <h3>🌳 Protect Nature</h3>
+            <p>Plant trees, protect forests and preserve
+            biodiversity for future generations.</p>
+        </div>
+
+        <div class="about-card">
+            <h3>♻️ Sustainable Living</h3>
+            <p>Reduce waste, reuse materials and recycle
+            to create a cleaner environment.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CLIMATE ACTIONS -->
+<section class="section light-bg" id="actions">
+    <h2>Take Climate Action</h2>
+    <p class="section-intro">
+        Every small action makes a difference.
+    </p>
+
+    <div class="action-grid">
+        <div class="action-card">
+            <div class="action-icon">🌳</div>
+            <h3>Plant Trees</h3>
+            <p>Grow more trees and protect green spaces.</p>
+        </div>
+
+        <div class="action-card">
+            <div class="action-icon">💧</div>
+            <h3>Save Water</h3>
+            <p>Use water carefully and avoid wastage.</p>
+        </div>
+
+        <div class="action-card">
+            <div class="action-icon">⚡</div>
+            <h3>Save Energy</h3>
+            <p>Switch off lights and unused electrical devices.</p>
+        </div>
+
+        <div class="action-card">
+            <div class="action-icon">🚲</div>
+            <h3>Use Green Transport</h3>
+            <p>Walk, cycle or use public transportation.</p>
+        </div>
+
+        <div class="action-card">
+            <div class="action-icon">♻️</div>
+            <h3>Recycle Waste</h3>
+            <p>Reuse products and separate recyclable waste.</p>
+        </div>
+
+        <div class="action-card">
+            <div class="action-icon">🌞</div>
+            <h3>Use Solar Energy</h3>
+            <p>Choose renewable energy whenever possible.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CARBON CALCULATOR -->
+<section class="section" id="calculator">
+    <h2>Carbon Footprint Calculator</h2>
+    <p class="section-intro">
+        Calculate an approximate monthly carbon footprint.
+    </p>
+
+    <div class="calculator-box">
+        <form id="carbonForm">
+
+            <label for="electricity">Monthly electricity usage (kWh)</label>
+            <input type="number" id="electricity" min="0"
+                   max="100000" step="any" required
+                   placeholder="Example: 100">
+
+            <label for="travel">Monthly car travel (km)</label>
+            <input type="number" id="travel" min="0"
+                   max="100000" step="any" required
+                   placeholder="Example: 200">
+
+            <label for="waste">Monthly household waste (kg)</label>
+            <input type="number" id="waste" min="0"
+                   max="100000" step="any" required
+                   placeholder="Example: 20">
+
+            <button type="submit" class="btn">Calculate Footprint</button>
+        </form>
+
+        <div id="carbonResult" class="result" aria-live="polite">
+            Your result will appear here.
+        </div>
+    </div>
+</section>
+
+<!-- QUIZ SECTION -->
+<section class="section light-bg" id="quiz">
+    <h2>Climate Awareness Quiz</h2>
+    <p class="section-intro">
+        Test your knowledge about the environment!
+    </p>
+
+    <div class="quiz-box">
+        <div id="quizContent">
+            <h3 id="question">Loading question...</h3>
+            <div id="options"></div>
+            <p id="quizProgress"></p>
+            <p id="quizFeedback" aria-live="polite"></p>
+            <button id="nextBtn" class="btn" disabled>Next Question</button>
+        </div>
+        <div id="quizResult" aria-live="polite"></div>
+    </div>
+</section>
+
+<!-- VOLUNTEER SECTION -->
+<section class="section" id="volunteer">
+    <h2>Become a Volunteer</h2>
+    <p class="section-intro">
+        Join us and help create a cleaner, greener world.
+    </p>
+
+    <div class="form-box">
+        <form id="volunteerForm">
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" required
+                   maxlength="60" placeholder="Enter your name">
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" required
+                   maxlength="100" placeholder="Enter your email">
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" required
+                   pattern="[0-9]{10}" maxlength="10"
+                   placeholder="10-digit mobile number">
+
+            <label for="activity">Choose an Activity</label>
+            <select id="activity" required>
+                <option value="">Select activity</option>
+                <option>Tree Plantation</option>
+                <option>Beach Cleaning</option>
+                <option>Waste Management</option>
+                <option>Climate Awareness Campaign</option>
+            </select>
+
+            <button type="submit" class="btn">Register Now</button>
+        </form>
+
+        <p id="volunteerMessage" aria-live="polite"></p>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="section light-bg" id="contact">
+    <h2>Contact Us</h2>
+    <p class="section-intro">
+        Together, we can make a difference.
+    </p>
+
+    <div class="form-box">
+        <form id="contactForm">
+            <label for="contactName">Your Name</label>
+            <input type="text" id="contactName" required>
+
+            <label for="contactEmail">Your Email</label>
+            <input type="email" id="contactEmail" required>
+
+            <label for="message">Your Message</label>
+            <textarea id="message" rows="4" required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+        <p id="contactMessage" aria-live="polite"></p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h3>🌿 EcoAction</h3>
+    <p>Save Nature. Save Future.</p>
+    <p>SDG 13 – Climate Action</p>
+    <p>© 2026 EcoAction | College Project</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
